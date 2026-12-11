@@ -1,6 +1,6 @@
 CC=gcc
 CFLAGS=-c -Wall -g
-LDFLAGS=-lm
+LDFLAGS=-lm -lpthread -lrt
 SOURCES=waveletTransform.c filter.c
 OBJECTS=$(SOURCES:.c=.o)
 EXECUTABLE=wavelet
