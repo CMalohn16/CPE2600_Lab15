@@ -7,7 +7,7 @@
 
 #include "filter.h"
 
-
+// Low pass filter that removes all odd indexed rows
 int horizLowPass(unsigned char *result, unsigned char *input, int width, int height)
 {
     for (int y = 0; y < height; y++)
@@ -24,6 +24,7 @@ int horizLowPass(unsigned char *result, unsigned char *input, int width, int hei
     return 0;
 }
 
+// Low pass filter that removes all odd indexed columns
 int vertLowPass(unsigned char *result, unsigned char *input, int width, int height)
 {
     for (int y = 0; y < height; y += 2)
@@ -40,6 +41,7 @@ int vertLowPass(unsigned char *result, unsigned char *input, int width, int heig
     return 0;
 }
 
+// High pass filter that removes all odd indexed rows
 int horizHighPass(unsigned char *result, unsigned char *input, int width, int height)
 {
     for (int y = 0; y < height; y++)
@@ -56,6 +58,7 @@ int horizHighPass(unsigned char *result, unsigned char *input, int width, int he
     return 0;
 }
 
+// High pass filter that removes all odd indexed columns
 int vertHighPass(unsigned char *result, unsigned char *input, int width, int height)
 {
     for (int y = 0; y < height; y += 2)
